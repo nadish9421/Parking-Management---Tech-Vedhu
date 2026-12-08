@@ -1,0 +1,18 @@
+{
+  "name": "Parkway Campus Parking",
+  "description": "Flask campus parking portal with live availability, an installable student app, QR entry and violation tracking.",
+  "keywords": ["flask", "parking", "pwa", "postgresql"],
+  "buildpacks": [{"url": "heroku/python"}],
+  "addons": [{"plan": "heroku-postgresql:essential-0"}],
+  "formation": {"web": {"quantity": 1, "size": "basic"}},
+  "env": {
+    "APP_ENV": {"value": "production"},
+    "DEMO_MODE": {"value": "0"},
+    "AUTO_INIT": {"value": "0"},
+    "SECRET_KEY": {"generator": "secret"},
+    "PAYMENT_MODE": {"value": "disabled"},
+    "CAMPUS_NAME": {"value": "Northwood University"},
+    "CAMPUS_TIMEZONE": {"value": "Asia/Kolkata"},
+    "CAMPUS_CURRENCY": {"value": "INR"}
+  }
+}

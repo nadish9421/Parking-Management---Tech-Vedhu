@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5743e3">
+  <meta name="description" content="Parkway campus parking. Check live availability, reserve a space, and bring a QR pass to the gate.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/static/icon-192.png">
+  <link rel="manifest" href="/static/manifest.webmanifest">
+  <link rel="preload" href="/static/vendor/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/parkway.css">
+  <title>Parkway · Campus Parking</title>
+  <script type="application/json" id="parkway-data">{{ boot|tojson }}</script>
+  <script src="/static/ui.js" defer></script>
+  <script src="/static/student.js" defer></script>
+  <script src="/static/staff.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div id="app"><div class="boot" role="status"><img alt="" width="40" height="40" src="/static/logo.svg"><span>Opening Parkway…</span></div></div>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <noscript><p class="no-js">Parkway uses JavaScript to show live spaces and manage reservations. Enable it and reload to continue.</p></noscript>
+</body>
+</html>
